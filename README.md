@@ -1,2 +1,2 @@
-# C-Thread-Study-Test
+# C++-Thread-Study-Test
 线程学习实验代码，1.单线程与多线程实验 2.互斥量实验 3.锁粒度实验
